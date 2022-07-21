@@ -1,1 +1,1 @@
-[**Discord**](https://discord.gg/Xodo)
+[**Discord**](https://discord.gg/Xodo) | [Creator](https://twitter.com/Xudwy/)
